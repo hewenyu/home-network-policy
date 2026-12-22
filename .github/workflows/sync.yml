@@ -1,0 +1,64 @@
+name: Sync DNS upstreams
+on:
+  schedule:
+    - cron: '17 2 * * *'
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths:
+      - policy/dns-*.txt
+      - upstreams.json
+      - scripts/build.py
+      - scripts/verify_adguard.py
+      - tests/**
+      - .github/workflows/sync.yml
+permissions:
+  contents: write
+concurrency:
+  group: publish-dns
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - name: Test, fetch pinned upstream revisions, validate changes
+        env:
+          GH_TOKEN: ${{ github.token }}
+          POLICY_COMMIT: ${{ github.sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m unittest discover -s tests -v
+          python3 scripts/check_policy.py
+          git ls-remote --heads origin dist > "$RUNNER_TEMP/dist-ref"
+          args=()
+          if test -s "$RUNNER_TEMP/dist-ref"; then
+            git fetch --depth=1 origin dist:refs/remotes/origin/dist
+            git show origin/dist:report.json > "$RUNNER_TEMP/previous.json"
+            args=(--previous "$RUNNER_TEMP/previous.json")
+          fi
+          python3 scripts/build.py --output "$RUNNER_TEMP/policy-output" "${args[@]}"
+          python3 scripts/verify_adguard.py "$RUNNER_TEMP/policy-output/adguard.txt"
+          cp LICENSE docs/SUBSCRIPTION.md "$RUNNER_TEMP/policy-output/"
+      - name: Publish validated list to dist
+        shell: bash
+        run: |
+          set -euo pipefail
+          if test -s "$RUNNER_TEMP/dist-ref"; then
+            git switch --detach origin/dist
+          else
+            git switch --orphan dist
+          fi
+          cp "$RUNNER_TEMP/policy-output/adguard.txt" adguard.txt
+          cp "$RUNNER_TEMP/policy-output/report.json" report.json
+          cp "$RUNNER_TEMP/policy-output/passthrough.json" passthrough.json
+          cp "$RUNNER_TEMP/policy-output/LICENSE" LICENSE
+          cp "$RUNNER_TEMP/policy-output/SUBSCRIPTION.md" README.md
+          git add adguard.txt report.json passthrough.json LICENSE README.md
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'dns: sync validated upstream rules'
+          git push origin HEAD:refs/heads/dist

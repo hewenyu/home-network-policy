@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "sources": [
+    {
+      "id": "adguard-dns",
+      "repo": "AdguardTeam/HostlistsRegistry",
+      "branch": "main",
+      "path": "assets/filter_1.txt",
+      "min_rules": 10000,
+      "license": "GPL-3.0",
+      "purpose": "现有 AdGuard DNS 基础列表，保留常见广告和追踪拦截"
+    },
+    {
+      "id": "hagezi-light",
+      "repo": "hagezi/dns-blocklists",
+      "branch": "main",
+      "path": "adblock/light.txt",
+      "min_rules": 10000,
+      "license": "GPL-3.0",
+      "purpose": "采用 Light 档补充广告、追踪与恶意域名，优先日常兼容性"
+    },
+    {
+      "id": "awa",
+      "repo": "TG-Twilight/AWAvenue-Ads-Rule",
+      "branch": "main",
+      "path": "AWAvenue-Ads-Rule.txt",
+      "min_rules": 300,
+      "license": "GPL-3.0",
+      "purpose": "补充国内应用广告规则；更新仍须通过本地业务例外检查"
+    }
+  ]
+}

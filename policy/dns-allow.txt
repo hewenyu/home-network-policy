@@ -1,0 +1,8 @@
+! 本地例外优先。仅此处维护；不得由上游覆盖。
+! 原有业务：保留当前 AdGuard user_rules 的放行范围。
+@@||cps-api.zve.ccwu.cc^$important
+@@||ddd.zve.ccwu.cc^$important
+! 微信 HTTPDNS：旧 217heidai/Cats-Team 列表导致 0.0.0.0 与 connection refused。
+! 覆盖此主机及其子域，不扩大到 qq.com.cn / 微信全部域名。
+! https://github.com/hagezi/dns-blocklists/issues/10254
+@@||dns.weixin.qq.com.cn^$important

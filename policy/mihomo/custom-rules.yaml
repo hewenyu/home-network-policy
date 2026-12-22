@@ -1,0 +1,160 @@
+- DOMAIN-SUFFIX,npmmirror.com,DIRECT
+- DOMAIN-SUFFIX,tailscale.com,DIRECT
+- DOMAIN-SUFFIX,ts.net,DIRECT
+- DOMAIN-SUFFIX,kilnflow.dev,DIRECT
+- DOMAIN-SUFFIX,visualstudio.com,线路选择
+- DOMAIN-SUFFIX,static.microsoft,线路选择
+- DOMAIN-SUFFIX,oneclient.sfx.ms,线路选择
+- DOMAIN,targetednotifications-tm.trafficmanager.net,线路选择
+- DOMAIN,nam.safelink.emails.azure.net,线路选择
+- DOMAIN-SUFFIX,greatfire.org,线路选择
+- DOMAIN-SUFFIX,awsstatic.com,线路选择
+- DOMAIN,api.apikey.fan,DIRECT
+- DOMAIN-SUFFIX,copilot.com,线路选择
+- DOMAIN-SUFFIX,clarity.ms,线路选择
+- DOMAIN-SUFFIX,nelreports.net,线路选择
+- DOMAIN-SUFFIX,microsoft.com,线路选择
+- DOMAIN-SUFFIX,microsoft.cn,线路选择
+- DOMAIN-SUFFIX,microsoft.com.cn,线路选择
+- DOMAIN-SUFFIX,cloud.microsoft,线路选择
+- DOMAIN-SUFFIX,microsoftonline.com,线路选择
+- DOMAIN-SUFFIX,microsoftonline.cn,线路选择
+- DOMAIN-SUFFIX,microsoftonline-p.com,线路选择
+- DOMAIN-SUFFIX,microsoftazuread-sso.com,线路选择
+- DOMAIN-SUFFIX,microsoftaccountguard.com,线路选择
+- DOMAIN-SUFFIX,microsoftusercontent.com,线路选择
+- DOMAIN-SUFFIX,microsoftapp.net,线路选择
+- DOMAIN-SUFFIX,s-microsoft.com,线路选择
+- DOMAIN-SUFFIX,live.com,线路选择
+- DOMAIN-SUFFIX,live.net,线路选择
+- DOMAIN-SUFFIX,live.cn,线路选择
+- DOMAIN-SUFFIX,outlook.com,线路选择
+- DOMAIN-SUFFIX,outlook.cn,线路选择
+- DOMAIN-SUFFIX,outlookmobile.com,线路选择
+- DOMAIN-SUFFIX,hotmail.com,线路选择
+- DOMAIN-SUFFIX,msn.com,线路选择
+- DOMAIN-SUFFIX,msn.cn,线路选择
+- DOMAIN-SUFFIX,msauth.net,线路选择
+- DOMAIN-SUFFIX,msauthimages.net,线路选择
+- DOMAIN-SUFFIX,msftauth.net,线路选择
+- DOMAIN-SUFFIX,msftauthimages.net,线路选择
+- DOMAIN-SUFFIX,msidentity.com,线路选择
+- DOMAIN-SUFFIX,passport.net,线路选择
+- DOMAIN-SUFFIX,passport.com,线路选择
+- DOMAIN-SUFFIX,accountcdn.msauth.net,线路选择
+- DOMAIN-SUFFIX,office.com,线路选择
+- DOMAIN-SUFFIX,office.net,线路选择
+- DOMAIN-SUFFIX,office365.com,线路选择
+- DOMAIN-SUFFIX,officeppe.net,线路选择
+- DOMAIN-SUFFIX,onedrive.com,线路选择
+- DOMAIN-SUFFIX,sharepoint.com,线路选择
+- DOMAIN-SUFFIX,sharepointonline.com,线路选择
+- DOMAIN-SUFFIX,windows.com,线路选择
+- DOMAIN-SUFFIX,windows.net,线路选择
+- DOMAIN-SUFFIX,windows-ppe.net,线路选择
+- DOMAIN-SUFFIX,windowsazure.com,线路选择
+- DOMAIN-SUFFIX,windowsupdate.com,线路选择
+- DOMAIN-SUFFIX,windowsupdate.microsoft.com,线路选择
+- DOMAIN-SUFFIX,msftconnecttest.com,线路选择
+- DOMAIN-SUFFIX,msftncsi.com,线路选择
+- DOMAIN-SUFFIX,bing.com,线路选择
+- DOMAIN-SUFFIX,bing.net,线路选择
+- DOMAIN-SUFFIX,bingapis.com,线路选择
+- DOMAIN-SUFFIX,azure.com,线路选择
+- DOMAIN-SUFFIX,azureedge.net,线路选择
+- DOMAIN-SUFFIX,azurefd.net,线路选择
+- DOMAIN-SUFFIX,azurewebsites.net,线路选择
+- DOMAIN-SUFFIX,aka.ms,线路选择
+- DOMAIN-SUFFIX,xbox.com,线路选择
+- DOMAIN-SUFFIX,xboxlive.com,线路选择
+- DOMAIN-SUFFIX,xboxlive.cn,线路选择
+- DOMAIN-SUFFIX,skype.com,线路选择
+- DOMAIN-SUFFIX,skypeassets.com,线路选择
+- DOMAIN-SUFFIX,gfx.ms,线路选择
+- DOMAIN,cps-api.zve.ccwu.cc,DIRECT
+- DOMAIN,new-api.zve.ccwu.cc,DIRECT
+- DOMAIN,ollama.com,DIRECT
+- DOMAIN,api-hk.i6dc.com,DIRECT
+- DOMAIN,api-ad-hk.i6dc.com,DIRECT
+- DOMAIN,claude.i6dc.com,DIRECT
+- DOMAIN-SUFFIX,claude.i6dc.com,DIRECT
+- DOMAIN,claude2.i6dc.com,DIRECT
+- DOMAIN-SUFFIX,claude2.i6dc.com,DIRECT
+- DOMAIN-SUFFIX,aisee.tv,DIRECT
+- DOMAIN-SUFFIX,gitv.tv,DIRECT
+- DOMAIN-SUFFIX,chatgpt.com,AI 专线
+- DOMAIN-SUFFIX,openai.com,AI 专线
+- DOMAIN-SUFFIX,oaistatic.com,AI 专线
+- DOMAIN-SUFFIX,oaiusercontent.com,AI 专线
+- DOMAIN-SUFFIX,oaistatsig.com,AI 专线
+- DOMAIN-SUFFIX,sora.com,AI 专线
+- DOMAIN-SUFFIX,chatgpt.livekit.cloud,AI 专线
+- DOMAIN-SUFFIX,claude.ai,AI 专线
+- DOMAIN-SUFFIX,claude.com,AI 专线
+- DOMAIN-SUFFIX,anthropic.com,AI 专线
+- DOMAIN-SUFFIX,clau.de,AI 专线
+- DOMAIN-SUFFIX,claudeusercontent.com,AI 专线
+- DOMAIN-SUFFIX,claudemcpclient.com,AI 专线
+- DOMAIN-SUFFIX,claudemcpcontent.com,AI 专线
+- DOMAIN-SUFFIX,gemini.google.com,AI 专线
+- DOMAIN-SUFFIX,gemini.google,AI 专线
+- DOMAIN-SUFFIX,gemini.gstatic.com,AI 专线
+- DOMAIN-SUFFIX,aistudio.google.com,AI 专线
+- DOMAIN-SUFFIX,ai.studio,AI 专线
+- DOMAIN-SUFFIX,notebooklm.google.com,AI 专线
+- DOMAIN-SUFFIX,notebooklm.google,AI 专线
+- DOMAIN-SUFFIX,makersuite.google.com,AI 专线
+- DOMAIN-SUFFIX,labs.google.com,AI 专线
+- DOMAIN-SUFFIX,labs.google,AI 专线
+- DOMAIN-SUFFIX,flow.google.com,AI 专线
+- DOMAIN-SUFFIX,flow.google,AI 专线
+- DOMAIN-SUFFIX,grok.com,线路选择
+- DOMAIN-SUFFIX,x.ai,线路选择
+- DOMAIN-SUFFIX,grokusercontent.com,线路选择
+- DOMAIN-SUFFIX,x.com,线路选择
+- DOMAIN-SUFFIX,twitter.com,线路选择
+- DOMAIN-SUFFIX,twimg.com,线路选择
+- DOMAIN-SUFFIX,t.co,线路选择
+- DOMAIN-SUFFIX,twitteroauth.com,线路选择
+- DOMAIN-SUFFIX,twtrdns.net,线路选择
+- DOMAIN-SUFFIX,twttr.com,线路选择
+- DOMAIN-SUFFIX,twttr.net,线路选择
+- DOMAIN-SUFFIX,twvid.com,线路选择
+- DOMAIN,ai.google.dev,AI 专线
+- DOMAIN,generativelanguage.googleapis.com,AI 专线
+- DOMAIN,notebooklm.googleapis.com,AI 专线
+- DOMAIN,notebooklm-pa.googleapis.com,AI 专线
+- DOMAIN,alkalicore-pa.clients6.google.com,AI 专线
+- DOMAIN,alkalimakersuite-pa.clients6.google.com,AI 专线
+- DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com,AI 专线
+- DOMAIN,aisandbox-pa.googleapis.com,AI 专线
+- DOMAIN-SUFFIX,muse.ai,AI 专线
+- DOMAIN-SUFFIX,cursor-cdn.com,线路选择
+- DOMAIN-SUFFIX,cursor.com,线路选择
+- DOMAIN-SUFFIX,cursorapi.com,线路选择
+- DOMAIN-SUFFIX,cursorvm.com,线路选择
+- DOMAIN-SUFFIX,cursor.sh,线路选择
+- DOMAIN,accounts.spacexsi.com,线路选择
+- DOMAIN,auth.grokipedia.com,线路选择
+- DOMAIN,anysphere-binaries.s3.us-east-1.amazonaws.com,线路选择
+- DOMAIN,agent-stores.s3.us-east-1.amazonaws.com,线路选择
+- DOMAIN,agent-stores.s3.amazonaws.com,线路选择
+- DOMAIN,cursor.blob.core.windows.net,线路选择
+- DOMAIN,github.com,AI 专线
+- DOMAIN,ssh.github.com,AI 专线
+
+- DOMAIN-SUFFIX,hf-mirror.com,DIRECT
+- DOMAIN-SUFFIX,hf-cdn.sufy.com,DIRECT
+- DOMAIN-SUFFIX,huggingface.co,下载组
+- DOMAIN-SUFFIX,hf.co,下载组
+- DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app,下载组
+- DOMAIN,storage.googleapis.com,下载组
+- DOMAIN,startd.zve.ccwu.cc,DIRECT
+- DOMAIN,start.zve.ccwu.cc,DIRECT
+- DOMAIN,cloudflare.com,AI 专线
+- DOMAIN-SUFFIX,www.cloudflare.com,AI 专线
+- DOMAIN-SUFFIX,dash.cloudflare.com,AI 专线
+- DOMAIN,challenges.cloudflare.com,AI 专线
+- DOMAIN-SUFFIX,stripe.com,AI 专线
+- DOMAIN-SUFFIX,stripe.network,AI 专线
+- DOMAIN-SUFFIX,stripecdn.com,AI 专线

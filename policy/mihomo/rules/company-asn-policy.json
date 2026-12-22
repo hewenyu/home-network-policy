@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "target": "线路选择",
+  "domain_priority": true,
+  "max_prefixes": 20000,
+  "max_generated_rules": 20000,
+  "networks": [
+    {
+      "asn": 4167,
+      "company_group": "anthropic",
+      "expected_registrant_handle": "AP-2440",
+      "rdap_url": "https://rdap.arin.net/registry/autnum/4167",
+      "organization_asns_url": "https://whois.arin.net/rest/org/AP-2440/asns.json",
+      "allow_empty_baseline": true
+    },
+    {
+      "asn": 60808,
+      "company_group": "anthropic",
+      "expected_registrant_handle": "AP-2440",
+      "rdap_url": "https://rdap.arin.net/registry/autnum/60808",
+      "organization_asns_url": "https://whois.arin.net/rest/org/AP-2440/asns.json",
+      "allow_empty_baseline": false
+    },
+    {
+      "asn": 399358,
+      "company_group": "anthropic",
+      "expected_registrant_handle": "AP-2440",
+      "rdap_url": "https://rdap.arin.net/registry/autnum/399358",
+      "organization_asns_url": "https://whois.arin.net/rest/org/AP-2440/asns.json",
+      "allow_empty_baseline": false
+    },
+    {
+      "asn": 400243,
+      "company_group": "anthropic",
+      "expected_registrant_handle": "AP-2440",
+      "rdap_url": "https://rdap.arin.net/registry/autnum/400243",
+      "organization_asns_url": "https://whois.arin.net/rest/org/AP-2440/asns.json",
+      "allow_empty_baseline": true
+    },
+    {
+      "asn": 401551,
+      "company_group": "anthropic",
+      "expected_registrant_handle": "AP-2440",
+      "rdap_url": "https://rdap.arin.net/registry/autnum/401551",
+      "organization_asns_url": "https://whois.arin.net/rest/org/AP-2440/asns.json",
+      "allow_empty_baseline": true
+    },
+    {
+      "asn": 232,
+      "company_group": "openai",
+      "expected_registrant_handle": "OOL-15",
+      "rdap_url": "https://rdap.arin.net/registry/autnum/232",
+      "organization_asns_url": "https://whois.arin.net/rest/org/OOL-15/asns.json",
+      "allow_empty_baseline": false
+    },
+    {
+      "asn": 401518,
+      "company_group": "openai",
+      "expected_registrant_handle": "OOL-15",
+      "rdap_url": "https://rdap.arin.net/registry/autnum/401518",
+      "organization_asns_url": "https://whois.arin.net/rest/org/OOL-15/asns.json",
+      "allow_empty_baseline": false
+    },
+    {
+      "asn": 401864,
+      "company_group": "openai",
+      "expected_registrant_handle": "OOL-15",
+      "rdap_url": "https://rdap.arin.net/registry/autnum/401864",
+      "organization_asns_url": "https://whois.arin.net/rest/org/OOL-15/asns.json",
+      "allow_empty_baseline": true
+    },
+    {
+      "asn": 13414,
+      "company_group": "twitter_xai",
+      "expected_registrant_handle": "TWITT",
+      "rdap_url": "https://rdap.arin.net/registry/autnum/13414",
+      "organization_asns_url": "https://whois.arin.net/rest/org/TWITT/asns.json",
+      "allow_empty_baseline": false
+    },
+    {
+      "asn": 35995,
+      "company_group": "twitter_xai",
+      "expected_registrant_handle": "TWITT",
+      "rdap_url": "https://rdap.arin.net/registry/autnum/35995",
+      "organization_asns_url": "https://whois.arin.net/rest/org/TWITT/asns.json",
+      "allow_empty_baseline": false
+    },
+    {
+      "asn": 54888,
+      "company_group": "twitter_xai",
+      "expected_registrant_handle": "TWITT",
+      "rdap_url": "https://rdap.arin.net/registry/autnum/54888",
+      "organization_asns_url": "https://whois.arin.net/rest/org/TWITT/asns.json",
+      "allow_empty_baseline": true
+    },
+    {
+      "asn": 63179,
+      "company_group": "twitter_xai",
+      "expected_registrant_handle": "TWITT",
+      "rdap_url": "https://rdap.arin.net/registry/autnum/63179",
+      "organization_asns_url": "https://whois.arin.net/rest/org/TWITT/asns.json",
+      "allow_empty_baseline": false
+    },
+    {
+      "asn": 15169,
+      "company_group": "google",
+      "filter": "google-services",
+      "ownership_source": "https://peering.google.com/#/options/peering"
+    },
+    {
+      "asn": 36040,
+      "company_group": "google",
+      "filter": "google-services",
+      "ownership_source": "https://peering.google.com/#/options/peering"
+    },
+    {
+      "asn": 43515,
+      "company_group": "google",
+      "filter": "google-services",
+      "ownership_source": "https://peering.google.com/#/options/peering"
+    },
+    {
+      "asn": 5091,
+      "target": "AI 专线",
+      "company_group": "stripe",
+      "expected_registrant_handle": "STRIP-11",
+      "rdap_url": "https://rdap.arin.net/registry/autnum/5091",
+      "organization_asns_url": "https://whois.arin.net/rest/org/STRIP-11/asns.json",
+      "allow_empty_baseline": false
+    },
+    {
+      "asn": 394562,
+      "target": "AI 专线",
+      "company_group": "stripe",
+      "expected_registrant_handle": "STRIP-11",
+      "rdap_url": "https://rdap.arin.net/registry/autnum/394562",
+      "organization_asns_url": "https://whois.arin.net/rest/org/STRIP-11/asns.json",
+      "allow_empty_baseline": false
+    }
+  ]
+}
