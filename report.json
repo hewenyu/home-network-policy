@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "policy_revision": "0da8cbdcac5b200acf72dca85c5f2b3f8e1f48cc",
+  "policy_revision": "3e3d13a5aae4c2470834500363e84d252e431ca8",
   "sources": [
     {
       "id": "adguard-dns",

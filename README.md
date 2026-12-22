@@ -2,7 +2,7 @@
 
 订阅地址：https://raw.githubusercontent.com/hewenyu/home-network-policy/dist/adguard.txt
 
-家庭 DNS 使用的 GitHub Proxy 地址：https://github.boki.moe/https://raw.githubusercontent.com/hewenyu/home-network-policy/dist/adguard.txt
+家庭 DNS 使用的 GitHub Proxy 地址：https://gh-proxy.com/https://raw.githubusercontent.com/hewenyu/home-network-policy/dist/adguard.txt
 
 源代码与个人规则：https://github.com/hewenyu/home-network-policy/tree/master
 
