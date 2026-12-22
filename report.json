@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "policy_revision": "0da8cbdcac5b200acf72dca85c5f2b3f8e1f48cc",
+  "sources": [
+    {
+      "id": "adguard-dns",
+      "repo": "AdguardTeam/HostlistsRegistry",
+      "branch": "main",
+      "path": "assets/filter_1.txt",
+      "license": "GPL-3.0",
+      "commit": "3dc28f569b31af90bfa8165f2247484fa41b1565",
+      "url": "https://raw.githubusercontent.com/AdguardTeam/HostlistsRegistry/3dc28f569b31af90bfa8165f2247484fa41b1565/assets/filter_1.txt",
+      "sha256": "838aa15d41275ac8a0b0f2254c609e93bedef2143894570725f72f1b35553e26",
+      "block_count": 207733,
+      "allow_count": 11,
+      "skipped_count": 959
+    },
+    {
+      "id": "hagezi-light",
+      "repo": "hagezi/dns-blocklists",
+      "branch": "main",
+      "path": "adblock/light.txt",
+      "license": "GPL-3.0",
+      "commit": "eb571b7ef55199d5fc19832a80ca310976f6accf",
+      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/eb571b7ef55199d5fc19832a80ca310976f6accf/adblock/light.txt",
+      "sha256": "1b8d2b6c5ba838daa7fc4eab02e21e46b1c8ded580058b267d6e839f9a9d9217",
+      "block_count": 103061,
+      "allow_count": 0,
+      "skipped_count": 0
+    },
+    {
+      "id": "awa",
+      "repo": "TG-Twilight/AWAvenue-Ads-Rule",
+      "branch": "main",
+      "path": "AWAvenue-Ads-Rule.txt",
+      "license": "GPL-3.0",
+      "commit": "b70d71b65b83e0c152641bb6bb4dcf5375e286b7",
+      "url": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/b70d71b65b83e0c152641bb6bb4dcf5375e286b7/AWAvenue-Ads-Rule.txt",
+      "sha256": "a49cc55c3f4e446b0cbb486914c231317261b93be3d8f1b38bb45d3a85f3ee5c",
+      "block_count": 977,
+      "allow_count": 0,
+      "skipped_count": 4
+    }
+  ],
+  "rule_count": 272241,
+  "local_block_count": 30,
+  "local_allow_count": 3,
+  "policy_sha256": {
+    "policy/dns-block.txt": "edc3f1b06ac94b1aab6c586265f88b0c7a129ad7bf30a6ca024d4630a6436ac7",
+    "policy/dns-allow.txt": "e7e5be18bf567f31fef54d19003cb65dc666c906192b98d801c09b7a16ea70be",
+    "upstreams.json": "2c269d6634f666259d8681f6dc3680e6dc3673273eef564d2d5560ad6c22e5c7"
+  },
+  "output_sha256": "d82dc33614463ec555b6bbe8d12e164a28baa199defe2def318c64bb9ec8821a",
+  "local_allow_conflicts": {
+    "cps-api.zve.ccwu.cc": [],
+    "ddd.zve.ccwu.cc": [],
+    "dns.weixin.qq.com.cn": []
+  }
+}
