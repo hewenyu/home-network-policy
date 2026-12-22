@@ -8,6 +8,7 @@ on:
     paths:
       - policy/dns-*.txt
       - upstreams.json
+      - docs/SUBSCRIPTION.md
       - scripts/build.py
       - scripts/verify_adguard.py
       - tests/**

@@ -5,7 +5,7 @@
 ## DNS 订阅
 
 ```
-https://github.boki.moe/https://raw.githubusercontent.com/hewenyu/home-network-policy/dist/adguard.txt
+https://gh-proxy.com/https://raw.githubusercontent.com/hewenyu/home-network-policy/dist/adguard.txt
 ```
 
 以上为按用户要求配置的 GitHub Proxy 地址；原始地址为 `https://raw.githubusercontent.com/hewenyu/home-network-policy/dist/adguard.txt`。首次切换前核对代理返回文件与发布 SHA256 一致；代理缓存可能使更新延后。
