@@ -2,6 +2,7 @@
 """Validate a list with the same AdGuard engine before publication; no production edits."""
 import argparse
 import json
+import os
 from pathlib import Path
 import subprocess
 import tempfile
@@ -36,6 +37,8 @@ def verify(path, image):
         Path(folder, 'AdGuardHome.yaml').write_text(json.dumps(config))
         try:
             run('docker', 'run', '--detach', '--name', name,
+                '--user', str(os.getuid()) + ':' + str(os.getgid()),
+                '--sysctl', 'net.ipv4.ip_unprivileged_port_start=0',
                 '-p', '127.0.0.1::3000', '-v', folder + ':/config', image,
                 '--no-check-update', '--no-etc-hosts', '-c', '/config/AdGuardHome.yaml', '-w', '/config/work')
             port = run('docker', 'port', name, '3000/tcp').rsplit(':', 1)[1]
