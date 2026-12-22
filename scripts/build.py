@@ -20,6 +20,12 @@ def digest(data):
     return hashlib.sha256(data).hexdigest()
 
 
+def auth_config(token):
+    if not token or any(ord(c) < 33 or ord(c) > 126 for c in token):
+        raise ValueError('Invalid token encoding')
+    return 'header = ' + json.dumps('Authorization: Bearer ' + token) + '\n'
+
+
 def parse(text, *, local=False):
     blocks, allows, skipped = set(), set(), []
     for line in text.splitlines():
@@ -59,10 +65,8 @@ def download(url, raw_api=False):
         config = ''
         if url.startswith('https://api.github.com/') and os.environ.get('GH_TOKEN'):
             token = os.environ['GH_TOKEN']
-            if not re.fullmatch(r'[A-Za-z0-9_]+', token):
-                raise ValueError('Invalid token encoding')
             args += ['--config', '-']
-            config = 'header = "Authorization: Bearer ' + token + '"\n'
+            config = auth_config(token)
         result = subprocess.run(args, input=config, text=True, capture_output=True, timeout=115)
         if result.returncode:
             raise RuntimeError('Download failed: ' + url + ' (' + str(result.returncode) + ')')

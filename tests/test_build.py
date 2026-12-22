@@ -10,6 +10,12 @@ spec.loader.exec_module(b)
 
 
 class FilterTests(unittest.TestCase):
+    def test_token_header_accepts_printable_tokens_without_header_injection(self):
+        self.assertIn('token.v1+/=-_', b.auth_config('token.v1+/=-_'))
+        self.assertIn('\\"', b.auth_config('token"value'))
+        with self.assertRaises(ValueError):
+            b.auth_config('token\r\nX-Header: value')
+
     def test_modifiers_are_never_widened(self):
         blocks, allows, skipped = b.parse('||ads.example.com^\n||example.com^$third-party\n||x.example.com^$badfilter\n||y.example.com^$important\n@@||safe.example.com^')
         self.assertEqual(blocks, {'ads.example.com'})

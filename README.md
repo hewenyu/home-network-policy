@@ -5,8 +5,10 @@
 ## DNS 订阅
 
 ```
-https://raw.githubusercontent.com/hewenyu/home-network-policy/dist/adguard.txt
+https://github.boki.moe/https://raw.githubusercontent.com/hewenyu/home-network-policy/dist/adguard.txt
 ```
+
+以上为按用户要求配置的 GitHub Proxy 地址；原始地址为 `https://raw.githubusercontent.com/hewenyu/home-network-policy/dist/adguard.txt`。首次切换前核对代理返回文件与发布 SHA256 一致；代理缓存可能使更新延后。
 
 每日 UTC 02:17（北京时间 10:17）从三个上游同步，也可在 Actions 手动执行 **Sync DNS upstreams**。本地 DNS 例外始终由本仓库维护。下载失败、规则数量突变或校验失败时不会发布；DNS 端继续使用上一版。
 
