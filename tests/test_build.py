@@ -61,11 +61,45 @@ class FilterTests(unittest.TestCase):
                     b.build(out, Path(directory) / 'cache')
             self.assertEqual(target.read_text(), 'previous validated list')
 
+    def test_allowlist_is_local_only_and_retains_important_priority(self):
+        allowed = {'tnc0-aliec2.zijieapi.com', 'cps-api.zve.ccwu.cc'}
+        rules = b.compile_allowlist(allowed)
+        blocks, allows, skipped = b.parse('\n'.join(rules), local=True)
+        self.assertEqual((blocks, allows, skipped), (set(), allowed, []))
+        self.assertTrue(all(rule.endswith('^$important') for rule in rules))
+        self.assertNotIn('@@||zijieapi.com^$important', rules)
+        self.assertEqual(b.compile_allowlist(set()), [])
+
+    def test_build_publishes_auditable_standalone_allowlist(self):
+        import json
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory) / 'output'
+            source = ({'id': 'test-source', 'url': 'https://example.invalid/filter.txt'}, {'tnc0-aliec2.zijieapi.com'},
+                      {'upstream-only.example.com'}, ['||tnc*.zijieapi.com^'])
+            with patch.object(b, 'fetch_source', return_value=source):
+                report = b.build(output, Path(directory) / 'cache')
+            body = (output / 'allowlist.txt').read_bytes()
+            blocks, allows, skipped = b.parse(body.decode(), local=True)
+            self.assertEqual(allows, b.local_policy()[1])
+            self.assertEqual((blocks, skipped), (set(), []))
+            self.assertNotIn('upstream-only.example.com', allows)
+            self.assertEqual(report['allowlist_sha256'], b.digest(body))
+            self.assertEqual(json.loads((output / 'report.json').read_text()), report)
+            merged = (output / 'adguard.txt').read_text()
+            for rule in b.compile_allowlist(allows):
+                self.assertIn(rule, merged)
+            self.assertIn('||tnc*.zijieapi.com^', merged)
+            self.assertIn('@@||upstream-only.example.com^', merged)
+
     def test_local_business_policy(self):
         blocks, allows = b.local_policy()
         self.assertIn('dns.weixin.qq.com.cn', allows)
         self.assertIn('cps-api.zve.ccwu.cc', allows)
         self.assertIn('ddd.zve.ccwu.cc', allows)
+        self.assertTrue({'tnc0-aliec2.zijieapi.com', 'tnc0-alisc1.zijieapi.com',
+                         'tnc3-bjlgy.zijieapi.com'} <= allows)
+        self.assertNotIn('zijieapi.com', allows)
+        self.assertNotIn('tnc0-bjlgy.zijieapi.com', allows)
         self.assertIn('ixigua.com', blocks)
         self.assertIn('onethingpcs.com', blocks)
 

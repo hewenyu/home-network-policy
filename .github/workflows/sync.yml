@@ -41,7 +41,7 @@ jobs:
             args=(--previous "$RUNNER_TEMP/previous.json")
           fi
           python3 scripts/build.py --output "$RUNNER_TEMP/policy-output" "${args[@]}"
-          python3 scripts/verify_adguard.py "$RUNNER_TEMP/policy-output/adguard.txt"
+          python3 scripts/verify_adguard.py "$RUNNER_TEMP/policy-output/adguard.txt" --allowlist "$RUNNER_TEMP/policy-output/allowlist.txt"
           cp LICENSE docs/SUBSCRIPTION.md "$RUNNER_TEMP/policy-output/"
       - name: Publish validated list to dist
         shell: bash
@@ -53,11 +53,12 @@ jobs:
             git switch --orphan dist
           fi
           cp "$RUNNER_TEMP/policy-output/adguard.txt" adguard.txt
+          cp "$RUNNER_TEMP/policy-output/allowlist.txt" allowlist.txt
           cp "$RUNNER_TEMP/policy-output/report.json" report.json
           cp "$RUNNER_TEMP/policy-output/passthrough.json" passthrough.json
           cp "$RUNNER_TEMP/policy-output/LICENSE" LICENSE
           cp "$RUNNER_TEMP/policy-output/SUBSCRIPTION.md" README.md
-          git add adguard.txt report.json passthrough.json LICENSE README.md
+          git add adguard.txt allowlist.txt report.json passthrough.json LICENSE README.md
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

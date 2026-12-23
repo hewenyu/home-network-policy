@@ -10,6 +10,14 @@ https://gh-proxy.com/https://raw.githubusercontent.com/hewenyu/home-network-poli
 
 以上为按用户要求配置的 GitHub Proxy 地址；原始地址为 `https://raw.githubusercontent.com/hewenyu/home-network-policy/dist/adguard.txt`。首次切换前核对代理返回文件与发布 SHA256 一致；代理缓存可能使更新延后。
 
+独立 DNS 白名单订阅（在 AdGuard Home 的 **DNS 白名单** 中添加）：
+
+```
+https://gh-proxy.com/https://raw.githubusercontent.com/hewenyu/home-network-policy/dist/allowlist.txt
+```
+
+它与合并列表同源于 `policy/dns-allow.txt`，当前包括原有三个业务例外和三个已授权的 TNC 主机。`adguard.txt` 仍包含这些例外，现有订阅无需迁移；独立白名单可单独查看和刷新，不会放行整个 `zijieapi.com`。DNS 放行只解除解析过滤，**不等于 DIRECT**；国内/代理选路继续由 Mihomo 策略决定。
+
 每日 UTC 02:17（北京时间 10:17）从三个上游同步，也可在 Actions 手动执行 **Sync DNS upstreams**。本地 DNS 例外始终由本仓库维护。下载失败、规则数量突变或校验失败时不会发布；DNS 端继续使用上一版。
 
 | 上游 | 作用 | 选择理由 |
@@ -36,7 +44,7 @@ python3 -m unittest discover -s tests -v
 python3 scripts/check_policy.py
 python3 scripts/build.py
 # 使用 Docker 中的 AdGuard 验证实际拦截/放行语义
-python3 scripts/verify_adguard.py build/adguard.txt
+python3 scripts/verify_adguard.py build/adguard.txt --allowlist build/allowlist.txt
 # 重现已缓存输入；不会联网
 python3 scripts/build.py --offline --output build-replay
 # 更新时用上一发布版的 report.json 做数量变化检查

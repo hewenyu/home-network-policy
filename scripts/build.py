@@ -126,6 +126,10 @@ def local_policy():
     return blocks, allows
 
 
+def compile_allowlist(local_allows):
+    return ['@@||' + d + '^$important' for d in sorted(local_allows)]
+
+
 def compile_rules(results, local_blocks, local_allows):
     blocks, allows = set(), set()
     for _, source_blocks, source_allows, _ in results:
@@ -140,7 +144,7 @@ def compile_rules(results, local_blocks, local_allows):
     lines += ['@@||' + d + '^' for d in sorted(allows - local_allows)]
     lines += sorted(passthrough)
     lines += ['||' + d + '^$important' for d in sorted(local_blocks)]
-    lines += ['@@||' + d + '^$important' for d in sorted(local_allows)]
+    lines += compile_allowlist(local_allows)
     return lines
 
 
@@ -177,11 +181,18 @@ def build(output, cache, offline=False, previous=None):
         header.append('! Source: ' + meta['url'])
     text = '\n'.join(header + rules) + '\n'
     report['output_sha256'] = digest(text.encode())
+    allowlist_text = '\n'.join([
+        '! Title: Yueban Home Network DNS Allowlist', '! Expires: 24 hours',
+        '! Homepage: https://github.com/hewenyu/home-network-policy',
+        '! Generated only from policy/dns-allow.txt; DNS exceptions do not change routing',
+    ] + compile_allowlist(local_allows)) + '\n'
+    report['allowlist_sha256'] = digest(allowlist_text.encode())
     report['local_allow_conflicts'] = {
         domain: [m['id'] for m, b, _, _ in results if set(suffixes(domain)) & b]
         for domain in sorted(local_allows)}
     output.mkdir(parents=True, exist_ok=True)
     (output / 'adguard.txt').write_text(text)
+    (output / 'allowlist.txt').write_text(allowlist_text)
     (output / 'report.json').write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n')
     (output / 'passthrough.json').write_text(json.dumps({r[0]['id']: r[3] for r in results}, ensure_ascii=False, indent=2) + '\n')
     print(json.dumps({'rules': len(rules), 'sha256': report['output_sha256'],

@@ -6,3 +6,8 @@
 ! 覆盖此主机及其子域，不扩大到 qq.com.cn / 微信全部域名。
 ! https://github.com/hagezi/dns-blocklists/issues/10254
 @@||dns.weixin.qq.com.cn^$important
+! 豆包输入法启动重试时，三个 TNC 网络配置主机被上游精确/通配规则拦截。
+! 用户仅授权这三个已观察主机；其他 TNC、pc-mon、mon 保持原屏蔽。
+@@||tnc0-aliec2.zijieapi.com^$important
+@@||tnc0-alisc1.zijieapi.com^$important
+@@||tnc3-bjlgy.zijieapi.com^$important
