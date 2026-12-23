@@ -1,0 +1,10 @@
+! Title: Yueban Home Network DNS Allowlist
+! Expires: 24 hours
+! Homepage: https://github.com/hewenyu/home-network-policy
+! Generated only from policy/dns-allow.txt; DNS exceptions do not change routing
+@@||cps-api.zve.ccwu.cc^$important
+@@||ddd.zve.ccwu.cc^$important
+@@||dns.weixin.qq.com.cn^$important
+@@||tnc0-aliec2.zijieapi.com^$important
+@@||tnc0-alisc1.zijieapi.com^$important
+@@||tnc3-bjlgy.zijieapi.com^$important
