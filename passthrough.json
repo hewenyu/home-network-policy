@@ -227,6 +227,7 @@
     "/^https:\\/\\/(a|c)\\.[0-9a-f]{56}\\.com$/",
     "/^(a|c)\\.[0-9a-f]{56}\\.com$/",
     "||54.222.186.106^",
+    "||stamye.tech",
     ".libaishuo.com^",
     "||adapi*.boomplaymusic.com^",
     "||nelonenmedia-pmd-ads-*.nm-stream.nelonenmedia.fi^",
