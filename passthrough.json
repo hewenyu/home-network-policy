@@ -462,6 +462,7 @@
     "||*register.appsflyersdk.com^",
     "-inapps.appsflyersdk.com^",
     "dlsdk.appsflyer.com^",
+    "||tra-*.free-reels.com^",
     "||log*.boomplaymusic.com^",
     "||log-*.isnssdk.com^",
     "||ping*.bidease.com^",
