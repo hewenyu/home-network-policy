@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "policy_revision": "71cab7d616b25e5ad1c6af5bb2edc8b8cc0d6285",
+  "policy_revision": "876fd3d251d27c3a7592c05fd57333d51bfaaf6b",
   "sources": [
     {
       "id": "adguard-dns",
@@ -8,10 +8,10 @@
       "branch": "main",
       "path": "assets/filter_1.txt",
       "license": "GPL-3.0",
-      "commit": "4265c31868b484f728166ac8804a06885f792599",
-      "url": "https://raw.githubusercontent.com/AdguardTeam/HostlistsRegistry/4265c31868b484f728166ac8804a06885f792599/assets/filter_1.txt",
-      "sha256": "24f252913b380e1b481fc1929398e9eedddad9225e613db0459897f31e8edd8d",
-      "block_count": 211676,
+      "commit": "6aafc76461f75924ea20cca6d1b89d39da48c460",
+      "url": "https://raw.githubusercontent.com/AdguardTeam/HostlistsRegistry/6aafc76461f75924ea20cca6d1b89d39da48c460/assets/filter_1.txt",
+      "sha256": "130bca8278cd7d14eaa45f733ca1a7559859e3a36b5cb6b5df5363456eeb405d",
+      "block_count": 212449,
       "allow_count": 11,
       "skipped_count": 961
     },
@@ -21,10 +21,10 @@
       "branch": "main",
       "path": "adblock/light.txt",
       "license": "GPL-3.0",
-      "commit": "7a9caae824aa5af7ef4cac2134a9fdfe5174a2c5",
-      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/7a9caae824aa5af7ef4cac2134a9fdfe5174a2c5/adblock/light.txt",
-      "sha256": "2314dd7fd59f2486a50d93736f384cbd8975a469fad1f28dc1d3e2258dcf73d0",
-      "block_count": 101744,
+      "commit": "5ac27a8d9f90663d547dd56a9460479d55e4b884",
+      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/5ac27a8d9f90663d547dd56a9460479d55e4b884/adblock/light.txt",
+      "sha256": "dfb18e6a9fac6c4fc07aabebe611ddc09156e26050bcec0ce19241ce02a1d33d",
+      "block_count": 102131,
       "allow_count": 0,
       "skipped_count": 0
     },
@@ -34,23 +34,23 @@
       "branch": "main",
       "path": "AWAvenue-Ads-Rule.txt",
       "license": "GPL-3.0",
-      "commit": "0e8b7f9f48530eebd0f7e5883a76475deb468310",
-      "url": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/0e8b7f9f48530eebd0f7e5883a76475deb468310/AWAvenue-Ads-Rule.txt",
-      "sha256": "1dcdc6138bf7705f76f62767030780ed7e6ebfc2627f0b8c6f284ff90d17df41",
-      "block_count": 1009,
+      "commit": "0fa882e1479d6482d3311d8913de878e018585f0",
+      "url": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/0fa882e1479d6482d3311d8913de878e018585f0/AWAvenue-Ads-Rule.txt",
+      "sha256": "bc1fc66f9eedd31f008726b245994ea6d93257eb73788742c8839622baee399a",
+      "block_count": 1020,
       "allow_count": 0,
       "skipped_count": 4
     }
   ],
-  "rule_count": 274649,
-  "local_block_count": 30,
+  "rule_count": 275694,
+  "local_block_count": 35,
   "local_allow_count": 6,
   "policy_sha256": {
-    "policy/dns-block.txt": "edc3f1b06ac94b1aab6c586265f88b0c7a129ad7bf30a6ca024d4630a6436ac7",
+    "policy/dns-block.txt": "50ee66064ca556ae08d2a1f3119ba5837c69527dee39e6e69a6ac0338aed1a98",
     "policy/dns-allow.txt": "bd110a77b2edf40f35c5aff01947c09ba769056ce641822cb3f86885d14e05e6",
     "upstreams.json": "2c269d6634f666259d8681f6dc3680e6dc3673273eef564d2d5560ad6c22e5c7"
   },
-  "output_sha256": "02b5b3d17ced6d4e116166fbeabfd40497e8f374e5142b02d184010730740449",
+  "output_sha256": "df9b340af992f2504c1ae313192d0ab6edc3894e5352fa8534444b2f922485c8",
   "allowlist_sha256": "f723a17a11e8c7a641b73d44976f00ef61625be83681255e77907ec2dd39c376",
   "local_allow_conflicts": {
     "cps-api.zve.ccwu.cc": [],
