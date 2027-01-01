@@ -8,10 +8,10 @@
       "branch": "main",
       "path": "assets/filter_1.txt",
       "license": "GPL-3.0",
-      "commit": "6aafc76461f75924ea20cca6d1b89d39da48c460",
-      "url": "https://raw.githubusercontent.com/AdguardTeam/HostlistsRegistry/6aafc76461f75924ea20cca6d1b89d39da48c460/assets/filter_1.txt",
-      "sha256": "130bca8278cd7d14eaa45f733ca1a7559859e3a36b5cb6b5df5363456eeb405d",
-      "block_count": 212449,
+      "commit": "e692cf5ecec4798d7380532706eba38e55e2d7f3",
+      "url": "https://raw.githubusercontent.com/AdguardTeam/HostlistsRegistry/e692cf5ecec4798d7380532706eba38e55e2d7f3/assets/filter_1.txt",
+      "sha256": "d315cb48e3eb1e40bd194ac5b6e28c5f429857845d99a1a24c9ec441182bed0d",
+      "block_count": 212460,
       "allow_count": 11,
       "skipped_count": 961
     },
@@ -21,10 +21,10 @@
       "branch": "main",
       "path": "adblock/light.txt",
       "license": "GPL-3.0",
-      "commit": "5ac27a8d9f90663d547dd56a9460479d55e4b884",
-      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/5ac27a8d9f90663d547dd56a9460479d55e4b884/adblock/light.txt",
-      "sha256": "dfb18e6a9fac6c4fc07aabebe611ddc09156e26050bcec0ce19241ce02a1d33d",
-      "block_count": 102131,
+      "commit": "3e2fd9ed3dc031b3ab4e91beae4a8d26010bc97b",
+      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/3e2fd9ed3dc031b3ab4e91beae4a8d26010bc97b/adblock/light.txt",
+      "sha256": "79682e38e5cab85752c34239d7b7e7d6403d67e5849722ca4d1f294b27d689a9",
+      "block_count": 102147,
       "allow_count": 0,
       "skipped_count": 0
     },
@@ -42,7 +42,7 @@
       "skipped_count": 4
     }
   ],
-  "rule_count": 275694,
+  "rule_count": 275649,
   "local_block_count": 35,
   "local_allow_count": 6,
   "policy_sha256": {
@@ -50,7 +50,7 @@
     "policy/dns-allow.txt": "bd110a77b2edf40f35c5aff01947c09ba769056ce641822cb3f86885d14e05e6",
     "upstreams.json": "2c269d6634f666259d8681f6dc3680e6dc3673273eef564d2d5560ad6c22e5c7"
   },
-  "output_sha256": "df9b340af992f2504c1ae313192d0ab6edc3894e5352fa8534444b2f922485c8",
+  "output_sha256": "55a76fd0d45b206b3a7a1a2d8b3150e01cd2fdc96402e3215312c78dff25d8f3",
   "allowlist_sha256": "f723a17a11e8c7a641b73d44976f00ef61625be83681255e77907ec2dd39c376",
   "local_allow_conflicts": {
     "cps-api.zve.ccwu.cc": [],
