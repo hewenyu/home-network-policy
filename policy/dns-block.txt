@@ -43,3 +43,10 @@
 ||abtestvm.bytedance.com^
 ||lf3-short.ibytedapm.com^
 ||bytereplay.bytedance.net^
+!
+! 用户指定屏蔽的五个域名及其子域，Anthropic 仅限 s-cdn 分支。
+||s-cdn.anthropic.com^
+||sift.com^
+||siftscience.com^
+||hexagon-cdn.com^
+||hexagon-analytics.com^
